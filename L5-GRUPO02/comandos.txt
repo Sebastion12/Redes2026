@@ -1,0 +1,69 @@
+Qterminal es la terminal de mininet facil de usar, permite copiar y pegar desde el compu a la VM
+para mover lab5.py al mininet ñadir la carpeta de lab 5 a carpetas compartidas en Virtual box
+En mininet:
+sudo usermod -aG vboxsf $USER
+ - contraseña es wifi
+sudo reboot
+
+en Qterminal, escribir exit en mininet-wifi> porque si no no se borran las cagas de archivos
+cd /home/wifi/Desktop
+
+sudo python3 L5.py
+
+
+sta1 iw dev sta1-wlan0 link
+sta1 ping -i 0.2 sta3
+pingpair sta2 sta3
+iperf sta1 sta2
+exit
+
+
+
+OTROS:
+borrar topologia colgada por reinicio:
+sudo mn -c
+
+desde terminal, para ver las interfaces virtuales colgadas:
+ip link show
+
+desde terminal, para ver los switches activos con Open vSwitch:
+sudo ovs-vsctl show
+
+desde mininet-wifi en la terminal:
+* **net**: Muestra la topología completa y cómo está conectado cada nodo con los demás.
+* **nodes**: Lista todos los nodos presentes en la emulación (estaciones, APs, controladores).
+* **links**: Muestra el estado de todos los enlaces físicos/inalámbricos.
+* **ports**: Muestra los puertos e interfaces asociadas a cada Punto de Acceso o switch.
+
+
+PARA REEJECUTAR L5.PY:
+\# 1\. Limpiar la topología previa sudo mn -c 
+# 2\. Dar permisos a la interfaz gráfica X11 (para la ventana de movilidad) xhost +local:root 
+# 3\. Ejecutar el script preservando variables de entorno sudo -E python3 L5.py
+
+
+
+
+SOBRE ANÁLISIS:
+ N = 6 + (2 mod 4) = 6 + 2 = 8, al ser par, 1 central, habrán 4 nodos en la izquierda y 3 en la derecha
+ pérdida de señal 3.5 + 2/10 = 3.7, se tuvo que crear nueva línea
+
+
+APS:
+    AP0 = (0,0,0)
+    
+    AP1 = (-46,-37,0)
+    AP2 = (-113,-35,0)
+    AP3 = (-113,35,0)
+    AP4 = (-46,37,0)
+
+    AP5 = (61,-43,0)
+    AP6 = (130,0,0)
+    AP7 = (61,43,0)
+
+estaciones:
+    sta1 va a estar dentro del lóbulo izquierdo, sta1 = (-50,0,0)
+    sta2 debe estar fuera de cobertura de lóbulo izquierdo, sta2 = (-250,-15,0), a los 40 segundos debería estar en (250,-15,0)
+    sta3 en diagonal, desde cobertura de AP4 en (-47,38,0), va a pasar por AP0 y termina en AP5 = (61,-43,0)
+    sta4 empieza en (0,0,0), se desplaza por 20 segundos hasta lóbulo derecho, a los 20 segundos debería estar en (80,0,0)
+    sta5 cómo debe empezar fuera de la zona de solapamiento, entrar y salir de nuevo, se va a colocar en (0,140,0), y se debería mover a (0,-140,0)
