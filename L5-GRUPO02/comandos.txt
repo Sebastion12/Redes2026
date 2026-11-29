@@ -49,9 +49,9 @@ SOBRE ANÁLISIS:
  pérdida de señal 3.5 + 2/10 = 3.7, se tuvo que crear nueva línea
 
 
-APS:
+APS: todos en distintos canales, con un salto entre centro, izquierda y derecha
     AP0 = (0,0,0)
-    
+
     AP1 = (-46,-37,0)
     AP2 = (-113,-35,0)
     AP3 = (-113,35,0)
@@ -61,7 +61,7 @@ APS:
     AP6 = (130,0,0)
     AP7 = (61,43,0)
 
-estaciones:
+estaciones: macs simples, del 1 al 5
     sta1 va a estar dentro del lóbulo izquierdo, sta1 = (-50,0,0)
     sta2 debe estar fuera de cobertura de lóbulo izquierdo, sta2 = (-250,-15,0), a los 40 segundos debería estar en (250,-15,0)
     sta3 en diagonal, desde cobertura de AP4 en (-47,38,0), va a pasar por AP0 y termina en AP5 = (61,-43,0)
