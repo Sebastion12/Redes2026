@@ -64,6 +64,6 @@ APS: todos en distintos canales, con un salto entre centro, izquierda y derecha
 estaciones: macs simples, del 1 al 5
     sta1 va a estar dentro del lóbulo izquierdo, sta1 = (-50,0,0)
     sta2 debe estar fuera de cobertura de lóbulo izquierdo, sta2 = (-250,-15,0), a los 40 segundos debería estar en (250,-15,0)
-    sta3 en diagonal, desde cobertura de AP4 en (-47,38,0), va a pasar por AP0 y termina en AP5 = (61,-43,0)
+    sta3 en diagonal, desde cobertura de AP4 en (-47,38,0), va a pasar por AP0 y termina en AP5 = (61,-43,0) a los 45 segundos
     sta4 empieza en (0,0,0), se desplaza por 20 segundos hasta lóbulo derecho, a los 20 segundos debería estar en (80,0,0)
-    sta5 cómo debe empezar fuera de la zona de solapamiento, entrar y salir de nuevo, se va a colocar en (0,140,0), y se debería mover a (0,-140,0)
+    sta5 cómo debe empezar fuera de la zona de solapamiento, entrar y salir de nuevo, se va a colocar en (0,140,0), y se debería mover a (0,-140,0) en 70 segundos
