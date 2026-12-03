@@ -1,0 +1,42 @@
+wifi@wifi-virtualbox:~/Desktop$ sudo python L5.py
+*** Creating nodes
+*** Configuring propagation model
+*** Configuring nodes
+*** Associating Stations
+*** Rendering
+*** Mobility initialization
+*** Initialize network
+*** Starting Mininet CLI
+*** Starting CLI:
+mininet-wifi> iperf sta2 sta3
+*** Iperf: testing TCP bandwidth between sta2 and sta3 
+Exception in thread wifiParameters:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/local/lib/python3.12/dist-packages/mininet_wifi-2.7-py3.12.egg/mn_wifi/mobility.py", line 175, in parameters
+    self.config_links(mob_nodes)
+  File "/usr/local/lib/python3.12/dist-packages/mininet_wifi-2.7-py3.12.egg/mn_wifi/mobility.py", line 199, in config_links
+    ack = self.check_in_range(intf, ap_intf)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/mininet_wifi-2.7-py3.12.egg/mn_wifi/mobility.py", line 143, in check_in_range
+    self.ap_out_of_range(intf, ap_intf)
+  File "/usr/local/lib/python3.12/dist-packages/mininet_wifi-2.7-py3.12.egg/mn_wifi/mobility.py", line 109, in ap_out_of_range
+    intf.disconnect(ap_intf)
+  File "/usr/local/lib/python3.12/dist-packages/mininet_wifi-2.7-py3.12.egg/mn_wifi/link.py", line 539, in disconnect
+    self.iwdev_cmd('{} disconnect'.format(self.name))
+  File "/usr/local/lib/python3.12/dist-packages/mininet_wifi-2.7-py3.12.egg/mn_wifi/link.py", line 117, in iwdev_cmd
+    return self.cmd('iw dev', *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/mininet/link.py", line 70, in cmd
+    return self.node.cmd( *args, **kwargs )
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/mininet/node.py", line 386, in cmd
+    self.sendCmd( *args, **kwargs )
+  File "/usr/local/lib/python3.12/dist-packages/mininet/node.py", line 303, in sendCmd
+    assert self.shell and not self.waiting
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+*** Results: ['4.1 Mbits/sec', '4.1 Mbits/sec']

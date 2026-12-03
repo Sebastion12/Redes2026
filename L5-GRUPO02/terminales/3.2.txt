@@ -1,0 +1,352 @@
+wifi@wifi-virtualbox:~/Desktop$ sudo python L5.py
+*** Creating nodes
+*** Configuring propagation model
+*** Configuring nodes
+*** Associating Stations
+*** Rendering
+*** Mobility initialization
+*** Initialize network
+*** Starting Mininet CLI
+*** Starting CLI:
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 10407 bytes (208 packets)
+        TX: 910 bytes (10 packets)
+        signal: -36 dBm
+        tx bitrate: 12.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 12907 bytes (264 packets)
+        TX: 910 bytes (10 packets)
+        signal: -36 dBm
+        tx bitrate: 12.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 15785 bytes (327 packets)
+        TX: 910 bytes (10 packets)
+        signal: -36 dBm
+        tx bitrate: 12.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 18637 bytes (390 packets)
+        TX: 998 bytes (11 packets)
+        signal: -36 dBm
+        tx bitrate: 24.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 21163 bytes (447 packets)
+        TX: 998 bytes (11 packets)
+        signal: -36 dBm
+        tx bitrate: 24.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 23927 bytes (509 packets)
+        TX: 998 bytes (11 packets)
+        signal: -36 dBm
+        tx bitrate: 24.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 26867 bytes (575 packets)
+        TX: 998 bytes (11 packets)
+        signal: -36 dBm
+        tx bitrate: 24.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 30983 bytes (646 packets)
+        TX: 998 bytes (11 packets)
+        signal: -36 dBm
+        tx bitrate: 24.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 34073 bytes (713 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 36423 bytes (766 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 39579 bytes (832 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 42281 bytes (893 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 44957 bytes (953 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 47571 bytes (1012 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 50739 bytes (1078 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 53881 bytes (1145 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 56645 bytes (1207 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 59208 bytes (1263 packets)
+        TX: 1086 bytes (12 packets)
+        signal: -36 dBm
+        tx bitrate: 36.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 63676 bytes (1345 packets)
+        TX: 1110 bytes (13 packets)
+        signal: -36 dBm
+        tx bitrate: 1.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 66642 bytes (1407 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 68966 bytes (1459 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 71884 bytes (1522 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 74736 bytes (1586 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 77438 bytes (1647 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 80026 bytes (1705 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 82886 bytes (1767 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 85650 bytes (1829 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 88176 bytes (1886 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 90852 bytes (1946 packets)
+        TX: 1198 bytes (14 packets)
+        signal: -36 dBm
+        tx bitrate: 48.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 93642 bytes (2009 packets)
+        TX: 1222 bytes (15 packets)
+        signal: -36 dBm
+        tx bitrate: 1.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> sta3 iw dev sta3-wlan0 link
+Connected to 02:00:00:00:05:00 (on sta3-wlan0)
+        SSID: ap0-ssid
+        freq: 2412.0
+        RX: 96406 bytes (2071 packets)
+        TX: 1222 bytes (15 packets)
+        signal: -36 dBm
+        tx bitrate: 1.0 MBit/s
+        bss flags: short-slot-time
+        dtim period: 2
+        beacon int: 100
+mininet-wifi> exit
